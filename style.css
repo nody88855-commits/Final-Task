@@ -1,0 +1,38 @@
+h1{
+font-family: Arial, Helvetica, sans-serif;
+line-height: normal;
+font-size: larger;
+color: blue;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+line-height: normal;
+font-size: larger;
+color: blue;
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+line-height: normal;
+font-size: larger;
+color: blue;
+}
+h4{
+    font-family: Arial, Helvetica, sans-serif;
+line-height: normal;
+font-size: larger;
+color: blue;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+line-height: normal;
+font-size: larger;
+color:rgb(46, 33, 130);
+}
+th{
+    background-color: royalblue;
+    color: white;
+}
+td{
+    background-color: aliceblue;
+    color: navy;
+}
